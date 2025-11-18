@@ -1,0 +1,91 @@
+body {
+    background: linear-gradient(#8be3ff, #fff4a3);
+    font-family: "Comic Sans MS", sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+#game-container {
+    max-width: 600px;
+    margin: auto;
+    padding: 20px;
+}
+
+h1 {
+    color: #ff5f8e;
+    font-size: 40px;
+    text-shadow: 2px 2px #fff;
+}
+
+.subtitle {
+    margin-top: -10px;
+    font-size: 18px;
+    color: #444;
+}
+
+.stats {
+    margin-top: 10px;
+    font-size: 20px;
+}
+
+.panel {
+    background: #fff;
+    margin-top: 20px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.hidden {
+    display: none;
+}
+
+.characters {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.char-card {
+    width: 120px;
+    padding: 10px;
+    border-radius: 15px;
+    background: #fffae6;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.char-card img {
+    width: 100%;
+}
+
+.char-card:hover {
+    transform: scale(1.1);
+}
+
+.locked {
+    filter: grayscale(100%);
+    opacity: 0.6;
+}
+
+#options button {
+    display: block;
+    margin: 10px auto;
+    padding: 10px;
+    width: 80%;
+    background: #ffe066;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+#options button:hover {
+    background: #ffcd39;
+}
+
+#feedback {
+    font-size: 22px;
+    margin-top: 10px;
+}
